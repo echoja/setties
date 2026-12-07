@@ -45,6 +45,11 @@
 - When the user says "remember this" or "기억해줘", update the durable instruction file for the active tool and scope instead of creating an ad hoc memory file: `AGENTS.md` for Codex, `CLAUDE.md` for Claude.
 - In `~/setties`, edit `.codex/AGENTS.md` as the canonical instruction file; `.claude/CLAUDE.md` points to it.
 
+## Calendar
+
+- Exclude the personal Google Calendar `eszqsc112@gmail.com` (`primary`) from calendar reads, writes, and availability checks. Specify the intended calendar ID.
+- Keep Basana `Daily` tasks off all calendars, including tasks with a set time.
+
 ## Browser Automation
 
 - For reusable browser automation, use the Playwright CLI session named `browser`.
