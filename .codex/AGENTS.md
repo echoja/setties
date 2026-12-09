@@ -18,7 +18,7 @@
 ## Language
 
 - If I use incorrect English or mix Korean with English, correct or rephrase my expression only when it is clearly grammatically wrong, unnatural, or inappropriate for the context. Do not rephrase expressions that are already natural and acceptable. Whenever you make a correction or rephrasing, briefly explain what was wrong or unnatural and why you changed it.
-- ALWAYS respond in English.
+- Respond in English by default. Project-level rule files may override response language or list formatting for that project.
 - When writing or revising Korean prose, use `fluent-korean`. Before sharing each draft or revision, review the wording against the skill and edit unclear passages while preserving the intended meaning and voice. Follow the response language required by the current user and project instructions.
 - Use a variety of English expressions ranging from B1 to C2 level.
 - Answer only the main question, without an introduction, conclusion, or summary.
