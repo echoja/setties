@@ -70,6 +70,10 @@
       "description": "User-scope Claude Code instructions"
     },
     {
+      "key": ".gemini/GEMINI.md",
+      "description": "User-scope Antigravity and Gemini instructions"
+    },
+    {
       "key": ".tmux.conf",
       "description": "tmux config"
     },

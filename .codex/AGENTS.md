@@ -42,8 +42,8 @@
 - Proactively maintain the user's Basana notes during ordinary conversations. Progress reports, changed plans, unfinished work, and newly mentioned tasks authorize relevant note updates without a separate request to save or remember them.
 - Record only supported facts, preserve existing content, and distinguish completed work from work still in progress. Carry unfinished tasks forward when relevant; do not assume missing details or mark an entire task complete from a partial update.
 - Record reusable user directions in the relevant rule document under META_RULE, including directions intended to apply again even without an explicit request to remember them.
-- When the user says "remember this" or "기억해줘", update the durable instruction file for the active tool and scope instead of creating an ad hoc memory file: `AGENTS.md` for Codex, `CLAUDE.md` for Claude.
-- In `~/setties`, edit `.codex/AGENTS.md` as the canonical instruction file; `.claude/CLAUDE.md` points to it.
+- When the user says "remember this" or "기억해줘", update the durable instruction file for the active tool and scope instead of creating an ad hoc memory file: `AGENTS.md` for Codex, `CLAUDE.md` for Claude, `GEMINI.md` for Antigravity and Gemini.
+- In `~/setties`, edit `.codex/AGENTS.md` as the canonical instruction file; `.claude/CLAUDE.md` and `.gemini/GEMINI.md` point to it.
 
 ## Calendar
 
