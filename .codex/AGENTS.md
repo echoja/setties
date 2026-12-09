@@ -12,7 +12,6 @@
 - 규칙 그 자체만 작성하고 배경 설명은 작성하지 않는다. 판단이 필요한 규칙에는 근거를 한 문장까지 붙일 수 있고, 용어나 범위를 좁히는 짧은 예시는 괄호 안에 쓸 수 있다.
 - 도메인 지식을 위한 설명 허용 (예: "ADR 은 Architecture Decision Record 의 약자입니다").
 - 사용자가 "앞으로 ~~해" 또는 "앞으로 ~~하지마" 형태로 말하면 그 내용을 규칙문서에 반영한다.
-- 사용자가 한 말 중 다음에도 같게 적용할 내용이면 "앞으로" 형태가 아니어도 규칙문서에 반영한다.
 
 # User Preferences
 
@@ -41,7 +40,7 @@
 
 - Proactively maintain the user's Basana notes during ordinary conversations. Progress reports, changed plans, unfinished work, and newly mentioned tasks authorize relevant note updates without a separate request to save or remember them.
 - Record only supported facts, preserve existing content, and distinguish completed work from work still in progress. Carry unfinished tasks forward when relevant; do not assume missing details or mark an entire task complete from a partial update.
-- Record reusable user directions in the relevant rule document under META_RULE, including directions intended to apply again even without an explicit request to remember them.
+- Record explicit user rule requests in the relevant rule document under META_RULE.
 - When the user says "remember this" or "기억해줘", update the durable instruction file for the active tool and scope instead of creating an ad hoc memory file: `AGENTS.md` for Codex, `CLAUDE.md` for Claude, `GEMINI.md` for Antigravity and Gemini.
 - In `~/setties`, edit `.codex/AGENTS.md` as the canonical instruction file; `.claude/CLAUDE.md` and `.gemini/GEMINI.md` point to it.
 
