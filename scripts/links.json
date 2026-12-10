@@ -30,6 +30,10 @@
       "description": "Clear Korean writing style adapted for Codex"
     },
     {
+      "key": ".agents/skills/practice-from-past",
+      "description": "English practice skill sourced from past logged mistakes"
+    },
+    {
       "key": ".agents/skills/frontend-audit",
       "description": "Frontend quality audit orchestrator skill"
     },
