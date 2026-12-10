@@ -1,9 +1,9 @@
 ---
-name: practice-from-past
-description: Run a simple English practice session sourced from the user's logged past English mistakes. Use when the user says "practice from 과거" or asks to practice from past mistakes.
+name: practice-english-from-past
+description: Run a simple English practice session sourced from the user's logged past English mistakes. Use when the user says "practice from 과거", "practice english from past", or asks to practice from past English mistakes.
 ---
 
-# Practice From Past
+# Practice English From Past
 
 Source file: `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/basana/English Mistakes.md`
 
