@@ -1,5 +1,5 @@
 {
-  "model": "opus[1m]",
+  "model": "opus",
   "hooks": {
     "Stop": [
       {
@@ -18,14 +18,15 @@
     "refreshInterval": 5
   },
   "enabledPlugins": {
-    "context7@claude-plugins-official": true,
-    "figma@claude-plugins-official": true,
+    "context7@claude-plugins-official": false,
+    "figma@claude-plugins-official": false,
     "fluent-korean@fluent-korean": true,
     "frontend-design@claude-plugins-official": true,
     "ralph-loop@claude-plugins-official": false,
-    "rust-analyzer-lsp@claude-plugins-official": true,
-    "swift-lsp@claude-plugins-official": true,
-    "typescript-lsp@claude-plugins-official": true
+    "rust-analyzer-lsp@claude-plugins-official": false,
+    "swift-lsp@claude-plugins-official": false,
+    "typescript-lsp@claude-plugins-official": false,
+    "typescript-native-lsp@anthropic-plugin-directory": true
   },
   "extraKnownMarketplaces": {
     "fluent-korean": {
@@ -44,5 +45,6 @@
       "effortLevel": "high"
     }
   },
-  "skipDangerousModePermissionPrompt": true
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "auto"
 }

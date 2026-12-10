@@ -40,10 +40,13 @@ mkdir -p ~/.config/setties
 printf 'personal\n' > ~/.config/setties/profiles
 ```
 
+A work Mac that skips ttyd and Zed uses `work`.
+
 Profile selectors in `scripts/deps.json` control dependencies. Selectors in
 `scripts/checks.json` control non-dependency machine-state checks, including
-whether remote-access services must be enabled or disabled. `./v` reports which
-entries are active or skipped for the current profile.
+whether remote-access services must be enabled or disabled. Selectors in
+`scripts/jobs.json` control which launchd jobs `jobs apply` installs. `./v`
+reports which entries are active or skipped for the current profile.
 
 ## Manual install steps
 

@@ -197,6 +197,7 @@ def validate_links_schema() -> list[str]:
 
 def validate_jobs_schema() -> list[str]:
     def _extra_validator(items: list, errors: list[str]) -> None:
+        _validate_profile_selectors(items, errors, "jobs")
         seen: dict[str, int] = {}
         for i, item in enumerate(items):
             if not isinstance(item, dict):

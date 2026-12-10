@@ -51,6 +51,10 @@
     },
     {
       "label": "com.echoja.ttyd-tmux",
+      "exceptProfiles": [
+        "personal",
+        "work"
+      ],
       "description": "Persistent ttyd web terminal attached to an existing tmux session",
       "script": "scripts/ttyd-tmux.sh",
       "schedule": {},
@@ -71,6 +75,10 @@
     },
     {
       "label": "com.echoja.ttyd-mobile-control",
+      "exceptProfiles": [
+        "personal",
+        "work"
+      ],
       "description": "Mobile browser wrapper with tmux scroll controls for ttyd",
       "script": "scripts/ttyd-mobile-control.sh",
       "schedule": {},

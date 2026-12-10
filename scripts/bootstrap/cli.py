@@ -378,6 +378,12 @@ def verify() -> None:
     if platform.system() == "Darwin":
         console.rule("[bold]Launchd jobs[/bold]", align="left", style="dim")
         for entry in load_job_entries():
+            if inactive_reason := entry.inactive_reason(active):
+                console.print(
+                    f"[yellow]SKIP[/yellow]    {entry.label} ({inactive_reason})"
+                )
+                skipped += 1
+                continue
             if not is_script_present(entry):
                 console.print(f"[red]FAIL[/red]    {entry.label} - script missing: {entry.script}")
                 fail += 1
@@ -574,7 +580,8 @@ def jobs_apply(
     """Generate plist files and load launchd jobs."""
     require_darwin()
 
-    entries = load_job_entries()
+    active = active_profiles()
+    entries = [e for e in load_job_entries() if e.inactive_reason(active) is None]
     actions: list[str] = []
     for entry in entries:
         if not is_script_present(entry):
@@ -677,7 +684,11 @@ def jobs_status() -> None:
         console.print("No jobs configured.")
         return
 
+    active = active_profiles()
     for entry in entries:
+        if inactive_reason := entry.inactive_reason(active):
+            console.print(f"  {entry.label}: [yellow]skipped[/yellow] ({inactive_reason})")
+            continue
         parts: list[str] = []
 
         if is_script_present(entry):

@@ -7,6 +7,7 @@ import subprocess
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from .deps import check_inactive_reason
 from .utils import repo_root
 
 
@@ -20,6 +21,15 @@ class JobEntry:
     log: str | None = None
     run_at_load: bool = False
     keep_alive: bool = False
+    profiles: list[str] | None = None
+    except_profiles: list[str] | None = None
+
+    def inactive_reason(self, active: set[str]) -> str | None:
+        """Return why this job is skipped for the active profiles, or None when it applies."""
+        return check_inactive_reason(
+            {"profiles": self.profiles, "exceptProfiles": self.except_profiles},
+            active,
+        )
 
 
 def load_job_entries() -> list[JobEntry]:
@@ -36,6 +46,8 @@ def load_job_entries() -> list[JobEntry]:
             log=item.get("log"),
             run_at_load=item.get("run_at_load", False),
             keep_alive=item.get("keep_alive", False),
+            profiles=item.get("profiles"),
+            except_profiles=item.get("exceptProfiles"),
         )
         for item in data["jobs"]
     ]

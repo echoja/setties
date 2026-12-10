@@ -169,7 +169,8 @@
       ],
       "install": "brew install ttyd",
       "exceptProfiles": [
-        "personal"
+        "personal",
+        "work"
       ]
     },
     {
@@ -293,24 +294,6 @@
       "kind": "dir",
       "target": "/Applications/Visual Studio Code.app/Contents/Resources/app/bin",
       "install": "https://code.visualstudio.com/"
-    },
-    {
-      "label": "orca-app",
-      "kind": "dir",
-      "target": "/Applications/Orca.app",
-      "depends": [
-        "homebrew"
-      ],
-      "install": "brew install --cask stablyai/orca/orca"
-    },
-    {
-      "label": "orca-cli",
-      "kind": "command",
-      "target": "orca",
-      "depends": [
-        "orca-app"
-      ],
-      "install": "brew install --cask stablyai/orca/orca"
     },
     {
       "label": "choose",
@@ -480,7 +463,10 @@
       "label": "rosetta",
       "kind": "file",
       "target": "/Library/Apple/usr/share/rosetta/rosetta",
-      "install": "softwareupdate --install-rosetta --agree-to-license"
+      "install": "softwareupdate --install-rosetta --agree-to-license",
+      "exceptProfiles": [
+        "work"
+      ]
     },
     {
       "label": "kind",
@@ -501,13 +487,34 @@
       "install": "brew install --cask iterm2"
     },
     {
+      "label": "font-ibm-plex-mono",
+      "kind": "file",
+      "target": "$HOME/Library/Fonts/IBMPlexMono-Regular.otf",
+      "depends": [
+        "homebrew"
+      ],
+      "install": "brew install --cask font-ibm-plex-mono"
+    },
+    {
+      "label": "font-ibm-plex-sans-kr",
+      "kind": "file",
+      "target": "$HOME/Library/Fonts/IBMPlexSansKR-Regular.otf",
+      "depends": [
+        "homebrew"
+      ],
+      "install": "brew install --cask font-ibm-plex-sans-kr"
+    },
+    {
       "label": "dbeaver",
       "kind": "dir",
       "target": "/Applications/DBeaver.app",
       "depends": [
         "homebrew"
       ],
-      "install": "brew install --cask dbeaver-community"
+      "install": "brew install --cask dbeaver-community",
+      "exceptProfiles": [
+        "work"
+      ]
     },
     {
       "label": "postman",
@@ -534,16 +541,10 @@
       "depends": [
         "homebrew"
       ],
-      "install": "brew install --cask zed"
-    },
-    {
-      "label": "kiro",
-      "kind": "dir",
-      "target": "/Applications/Kiro.app",
-      "depends": [
-        "homebrew"
-      ],
-      "install": "brew install --cask kiro"
+      "install": "brew install --cask zed",
+      "exceptProfiles": [
+        "work"
+      ]
     },
     {
       "label": "obsidian",

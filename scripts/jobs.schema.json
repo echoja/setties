@@ -85,6 +85,18 @@
           "keep_alive": {
             "type": "boolean",
             "description": "Set launchd KeepAlive"
+          },
+          "profiles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "exceptProfiles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       }
