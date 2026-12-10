@@ -141,7 +141,10 @@
         "status"
       ],
       "expected": "success",
-      "fix": "open -a Tailscale"
+      "fix": "open -a Tailscale",
+      "exceptProfiles": [
+        "work"
+      ]
     },
     {
       "id": "git-diff-histogram",

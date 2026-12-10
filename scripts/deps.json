@@ -314,7 +314,10 @@
       "label": "tailscale",
       "kind": "dir",
       "target": "/Applications/Tailscale.app",
-      "install": "https://tailscale.com/download"
+      "install": "https://tailscale.com/download",
+      "exceptProfiles": [
+        "work"
+      ]
     },
     {
       "label": "tailscale-cli",
@@ -323,7 +326,10 @@
       "depends": [
         "tailscale"
       ],
-      "install": "https://tailscale.com/download"
+      "install": "https://tailscale.com/download",
+      "exceptProfiles": [
+        "work"
+      ]
     },
     {
       "label": "argocd",

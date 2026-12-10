@@ -3,6 +3,9 @@
   "jobs": [
     {
       "label": "com.echoja.colima",
+      "exceptProfiles": [
+        "work"
+      ],
       "description": "Start Colima at login and retry every minute, safely recovering pre-boot PID files",
       "script": "scripts/colima-start.sh",
       "schedule": {
