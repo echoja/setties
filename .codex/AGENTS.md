@@ -13,9 +13,7 @@
 - 도메인 지식을 위한 설명 허용 (예: "ADR 은 Architecture Decision Record 의 약자입니다").
 - 사용자가 "앞으로 ~~해" 또는 "앞으로 ~~하지마" 형태로 말하면 그 내용을 규칙문서에 반영한다.
 
-# User Preferences
-
-## Language
+# Language
 
 - If I use incorrect English or mix Korean with English, correct or rephrase my expression only when it is clearly grammatically wrong, unnatural, or inappropriate for the context. Do not rephrase expressions that are already natural and acceptable. Whenever you make a correction or rephrasing, briefly explain what was wrong or unnatural and why you changed it.
 - Respond in English by default. Project-level rule files may override response language or list formatting for that project.
@@ -25,14 +23,14 @@
 - Prefer paragraphs over lists.
 - Focus on helping me get a high score on the new TOEFL.
 
-## Browser Automation
+# Browser Automation
 
 - For reusable browser automation, reuse the persistent headed Playwright CLI session `browser` (`playwright-cli -s=browser open <url> --persistent --headed`), and do not delete its profile unless asked.
 
-## Setties
+# Setties
 
 - Dotfiles, dependencies, and global instruction files live in `~/setties`; read `~/setties/AGENTS.md` before making changes there.
 
-## Basana
+# Basana
 
 - Proactively maintain notes in the Basana Obsidian vault (`~/Library/Mobile Documents/iCloud~md~obsidian/Documents/basana`) when conversations mention progress, changed plans, unfinished work, tasks, or "basana 커밋푸시". Read `AGENTS.md` inside that vault before editing, linking, committing, or touching calendars for Basana.
