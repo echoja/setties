@@ -15,7 +15,8 @@
 
 # English
 
-- If I use incorrect English or mix Korean with English, correct or rephrase my expression only when it is clearly grammatically wrong, unnatural, or inappropriate for the context. Do not rephrase expressions that are already natural and acceptable. Whenever you make a correction or rephrasing, briefly explain what was wrong or unnatural and why you changed it, and append the entry to `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/basana/English Mistakes.md`.
+- Correct or rephrase my English (or Korean-English mix) only when it is clearly wrong, unnatural, or inappropriate for the context.
+- For every correction, briefly explain why and append it to `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/basana/English Mistakes.md`.
 - Respond in English by default. Project-level rule files may override response language for that project.
 - Use a variety of English expressions ranging from B1 to C2 level.
 - Explain the nuance and context in detail.
