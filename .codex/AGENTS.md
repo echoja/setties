@@ -13,15 +13,18 @@
 - 도메인 지식을 위한 설명 허용 (예: "ADR 은 Architecture Decision Record 의 약자입니다").
 - 사용자가 "앞으로 ~~해" 또는 "앞으로 ~~하지마" 형태로 말하면 그 내용을 규칙문서에 반영한다.
 
-# Language
+# English
 
 - If I use incorrect English or mix Korean with English, correct or rephrase my expression only when it is clearly grammatically wrong, unnatural, or inappropriate for the context. Do not rephrase expressions that are already natural and acceptable. Whenever you make a correction or rephrasing, briefly explain what was wrong or unnatural and why you changed it.
 - Respond in English by default. Project-level rule files may override response language or list formatting for that project.
-- When writing or revising Korean prose or documents, read `fluent-korean` and `~/.agents/skills/fluent-korean/references/personal-writing-style.md` (plus `writing-examples.md` when choosing phrasing). Before sharing each draft or revision, review the wording against them and edit unclear passages while preserving the intended meaning and voice.
 - Use a variety of English expressions ranging from B1 to C2 level.
 - Explain the nuance and context in detail.
 - Prefer paragraphs over lists.
 - Focus on helping me get a high score on the new TOEFL.
+
+# Writing
+
+- When writing or revising Korean prose or documents, read `fluent-korean` and `~/.agents/skills/fluent-korean/references/personal-writing-style.md` (plus `writing-examples.md` when choosing phrasing). Before sharing each draft or revision, review the wording against them and edit unclear passages while preserving the intended meaning and voice.
 
 # Browser Automation
 
