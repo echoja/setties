@@ -30,6 +30,11 @@
 
 - For reusable browser automation, reuse the persistent headed Playwright CLI session `browser` (`playwright-cli -s=browser open <url> --persistent --headed`), and do not delete its profile unless asked.
 
+# Web Previews
+
+- For build results and other web previews, share a mobile-friendly Tailscale Serve link. Verify the page and its assets through that link before sharing it.
+- On the preview server, put only the intended files in `~/.local/share/web-previews/<name>/`. Use the device's Tailscale HTTPS address on port `8444` with the path `/<name>/`. Keep previews private to the tailnet and preserve existing routes.
+
 # Setties
 
 - Dotfiles, dependencies, and global instruction files live in `~/setties`; read `~/setties/AGENTS.md` before making changes there.

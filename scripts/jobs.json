@@ -2,6 +2,17 @@
   "$schema": "./jobs.schema.json",
   "jobs": [
     {
+      "label": "com.echoja.web-previews",
+      "profiles": [
+        "server"
+      ],
+      "description": "Serve staged web previews on loopback for Tailscale Serve",
+      "script": "scripts/web-previews.sh",
+      "schedule": {},
+      "run_at_load": true,
+      "keep_alive": true
+    },
+    {
       "label": "com.echoja.colima",
       "exceptProfiles": [
         "work"
