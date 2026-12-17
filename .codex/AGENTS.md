@@ -42,4 +42,6 @@
 # Basana
 
 - Proactively maintain notes in the Basana Obsidian vault (`~/Library/Mobile Documents/iCloud~md~obsidian/Documents/basana`) when conversations mention progress, changed plans, unfinished work, tasks, or "basana 커밋푸시". Read `AGENTS.md` inside that vault before editing, linking, committing, or touching calendars for Basana.
+- Track active work in today's Basana daily note (a checkbox linked to a section `[[#<Section>]]`), updating it as progress happens (goal, workspace/branch, done, next, key paths, no secrets) so any agent can take over mid-chat; check it off when done.
+- Check the latest Basana daily note for matching unfinished work before starting or resuming a task.
 - When the user requests `코테 단련`, read `코테 단련.md` in Basana and resume its plan with one easy problem at a time. Log the problem when practice starts and update the same entry with the user's approach, hints, result, and next step as the session progresses.
