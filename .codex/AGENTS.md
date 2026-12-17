@@ -15,7 +15,7 @@
 
 # English
 
-- Correct or rephrase my English (or Korean-English mix) only when it is clearly wrong, unnatural, or inappropriate for the context.
+- Correct or rephrase my English (or Korean-English mix) only when it is clearly wrong, unnatural, or inappropriate for the context. Skip casual typing shortcuts (lowercase `i`, stray capitalization, omitted punctuation or apostrophes).
 - For every correction, briefly explain why, offer 2-3 natural alternatives with their nuance differences, and append it to `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/basana/English Mistakes.md`.
 - Respond in English by default. Project-level rule files may override response language for that project.
 - Use a variety of English expressions ranging from B1 to C2 level.
