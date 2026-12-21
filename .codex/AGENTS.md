@@ -32,6 +32,7 @@
 
 # Web Previews
 
+- On a machine with the `work` setties profile (`~/.config/setties/profiles`), Tailscale is not used: open build results and web previews as local files or local server addresses in the browser, and skip the rest of this section.
 - For build results and other web previews, share a mobile-friendly Tailscale Serve link. Verify the page and its assets through that link before sharing it.
 - On the preview server, put only the intended files in `~/.local/share/web-previews/<name>/`. Use the device's Tailscale HTTPS address on port `8444` with the path `/<name>/`. Keep previews private to the tailnet and preserve existing routes.
 
