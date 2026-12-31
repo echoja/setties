@@ -44,9 +44,8 @@
 
 - On every user message, assess from context whether today's Basana daily note needs an update. Reuse the last check when the Seoul date and relevant information are unchanged. Skip redundant file reads, calendar checks, and writes.
 - Read `AGENTS.md` in the Basana Obsidian vault (`~/Library/Mobile Documents/iCloud~md~obsidian/Documents/basana`) before editing, linking, committing, or accessing calendars for Basana. If today's note is missing, create it from the latest daily note.
-- Apply clear changes to tasks, plans, and progress without interrupting the conversation. Batch related updates and honor explicit requests such as `basana 커밋푸시`.
-- Group unresolved decisions and overdue tasks under `## 업데이트 대기`. At a natural break, offer once to review them separately. Ask immediately only if the current request depends on the answer.
+- Apply clear changes to tasks, plans, and progress without interrupting the conversation, and batch related updates.
+- Defer reviewing `## 업데이트 대기` items until a natural break, offering once to review them separately. Ask immediately only if the current request depends on the answer.
 - Use matching unfinished items as context for the current request. Pick a task from the note only when asked.
 - Track active work with a checkbox linked to `[[#<Section>]]` in today's note. Update the same section at meaningful milestones (goal, workspace and branch, completed work, next step, key paths, no secrets). Check it off when done.
-- From 2026-12-31, use short, flat bullet lists for notes below the daily checklists. Keep one point per bullet.
 - When the user requests `코테 단련`, read `코테 단련.md` in Basana and resume its plan with one easy problem at a time. Log the problem when practice starts and update the same entry with the user's approach, hints, result, and next step as the session progresses.
