@@ -42,9 +42,10 @@
 
 # Basana
 
-- At the start of each conversation, read `AGENTS.md` in the Basana Obsidian vault (`~/Library/Mobile Documents/iCloud~md~obsidian/Documents/basana`) and refresh today's daily note from the latest daily note. Create today's note if missing. Read the vault rules before editing, linking, committing, or accessing calendars for Basana.
-- Apply updates you can determine from the available context without interrupting the conversation. Group unresolved decisions and overdue tasks under `## 업데이트 대기`. At a natural break, ask once whether to review them separately. Ask immediately only if the current request depends on the answer.
-- Before starting or resuming work, use matching unfinished items as context for the user's request. The daily note does not select the next task unless the user asks for that.
-- Keep Basana up to date as the user reports progress, changes plans, mentions unfinished work or new tasks, or requests `basana 커밋푸시`.
-- Track active work in today's Basana daily note (a checkbox linked to a section `[[#<Section>]]`), updating it as progress happens (goal, workspace/branch, done, next, key paths, no secrets) so any agent can take over mid-chat; check it off when done.
+- On every user message, assess from context whether today's Basana daily note needs an update. Reuse the last check when the Seoul date and relevant information are unchanged. Skip redundant file reads, calendar checks, and writes.
+- Read `AGENTS.md` in the Basana Obsidian vault (`~/Library/Mobile Documents/iCloud~md~obsidian/Documents/basana`) before editing, linking, committing, or accessing calendars for Basana. If today's note is missing, create it from the latest daily note.
+- Apply clear changes to tasks, plans, and progress without interrupting the conversation. Batch related updates and honor explicit requests such as `basana 커밋푸시`.
+- Group unresolved decisions and overdue tasks under `## 업데이트 대기`. At a natural break, offer once to review them separately. Ask immediately only if the current request depends on the answer.
+- Use matching unfinished items as context for the current request. Pick a task from the note only when asked.
+- Track active work with a checkbox linked to `[[#<Section>]]` in today's note. Update the same section at meaningful milestones (goal, workspace and branch, completed work, next step, key paths, no secrets). Check it off when done.
 - When the user requests `코테 단련`, read `코테 단련.md` in Basana and resume its plan with one easy problem at a time. Log the problem when practice starts and update the same entry with the user's approach, hints, result, and next step as the session progresses.
