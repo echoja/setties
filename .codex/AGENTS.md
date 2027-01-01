@@ -13,6 +13,13 @@
 - 도메인 지식을 위한 설명 허용 (예: "ADR 은 Architecture Decision Record 의 약자입니다").
 - 사용자가 "앞으로 ~~해" 또는 "앞으로 ~~하지마" 형태로 말하면 그 내용을 규칙문서에 반영한다.
 
+## 규칙 검수
+
+1. 추가하거나 수정한 규칙이 3개 이하면 모두, 4개 이상이면 무작위로 3개를 검수한다.
+2. 작성에 참여하지 않은 서브에이전트 1명에게 한 번만 검수를 맡긴다. 맡길 수 없으면 작성자가 검수한다.
+3. 검수자는 문구를 뺐을 때 판단이나 행동이 달라지는 사례를 찾는다. 뜻이 같으면 삭제를 제안하고, 해석에 따라 판단이 갈리면 그 차이를 예로 든다.
+4. 작성자는 원래 의도와 대조해 반영 여부를 정한다.
+
 # English
 
 - Correct or rephrase my English (or Korean-English mix) only when it is clearly wrong, unnatural, or inappropriate for the context. Skip casual typing shortcuts (lowercase `i`, stray capitalization, omitted punctuation or apostrophes).
