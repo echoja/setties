@@ -134,6 +134,18 @@
       ]
     },
     {
+      "label": "cloudflare-cli",
+      "kind": "command",
+      "target": "cf",
+      "depends": [
+        "homebrew"
+      ],
+      "install": "brew install cloudflare-cli",
+      "profiles": [
+        "server"
+      ]
+    },
+    {
       "label": "terraform",
       "kind": "command",
       "target": "terraform",
